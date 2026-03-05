@@ -1,7 +1,6 @@
 #container {
   background-color: #0F172A;
   width: 1200px;
-  height: 1024px;
   padding: 40px 0px;
   justify-self: center;
   color: #F8FAFC;
@@ -25,14 +24,39 @@
   display: grid;
   grid-template-columns: 0.6fr 0.4fr;
   height: 350px;
+  padding: 24px;
+  padding-bottom: 0;
 }
 
 #mainLeft {
-  background-color: #0F172A;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  background-color:#1E293B;
+  border-right: 1px solid #0F172A;
+}
+
+.city {
+  font-size: 24px;
+}
+
+.date {
+  font-size: 18px;
 }
 
 #mainRight {
-  background-color: #0F172A;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color:#1E293B;
+  gap: 16px;
+  align-items: start;
+}
+
+.detail {
+  font-size: 22px;
 }
 
 #hourly {
@@ -46,23 +70,50 @@
   gap: 24px;
 }
 
+#todaysForecast {
+  padding: 24px;
+  padding-bottom: 0;
+}
+
 .hourlyCard {
+  display: grid;
+  grid-template-rows: 1fr 2fr 1fr;
   height: 140px;
   border-radius: 16px;
   align-self: center;
-  background-color:#1E293B;
-  
+  background-color:#1E293B; 
 }
 
-#sevenDay {
+.tempDiv, .timeDiv, .iconDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.iconDiv {
+justify-self: center;
+align-self: center;
+}
+
+#daily {
   display: grid;
-  grid-template-rows: repeat(7, 56px);
-  background-color: #64748B;
+  grid-template-rows: 35px repeat(7, 56px);
+  background-color: #0F172A;
+  padding: 24px;
+  padding-bottom: 0;
 }
 
 .dailyCard {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-evenly;
+  align-items: center;
   background-color: #1E293B;
   border: 1px solid #334155;
 }
+
+.span1 {
+  display: flex;
+  justify-content: center;
+  width: 50px;
+}
+
