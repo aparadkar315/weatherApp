@@ -10,8 +10,10 @@
         <nav id="nav">
             <div id="left">Weatherly</div>
             <div id="right">
-                <input type="search" id="search" placeholder="Search city">
-                <button>Switch To Celcius</button>
+                <button id="toggletemp">Switch To Celcius</button>
+                <input type="search" id="search" value="" placeholder="Search city">
+                <button type="submit" id="searchbtn">SEARCH</button>
+                
             </div>
         </nav>
         <main id="hero">
@@ -34,14 +36,12 @@
             </div>
         </main>
         <section id="todaysForecast">
-            <div>Todays Forecast</div>
+            <div class="title">Todays Forecast</div>
             <div id="hourly">
                 
             </div>           
         </section>
-        <section id="daily">
-            <div>7-Day Forecast</div>
-        </section>
+        <section id="daily"></section>
     </div>
 </body>
 </html>
