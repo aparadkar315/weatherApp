@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weatherly</title>
+  <script defer src="main.js"></script></head>
+  <body>
+    <div id="container">
+      <div id="loader">Loading . . .</div>
+      <div id="content" style="display: none">
+        <nav id="nav">
+          <div id="left">Weatherly</div>
+          <div id="right">
+            <button id="toggletemp">Switch To Celcius</button>
+            <input
+              type="search"
+              id="search"
+              value=""
+              placeholder="Search city"
+              required
+            />
+            <button type="submit" id="searchbtn">SEARCH</button>
+          </div>
+        </nav>
+        <main id="hero">
+          <div id="mainLeft">
+            <div class="city"></div>
+            <div class="date"></div>
+            <div class="mainIcon">
+              <img src="#" alt="" id="currentCondition" />
+            </div>
+            <div class="temp"></div>
+            <div class="condition"></div>
+            <div class="minmaxtemp"></div>
+          </div>
+          <div id="mainRight">
+            <div class="detail">Weather Details</div>
+            <div class="humidity"></div>
+            <div class="wind"></div>
+            <div class="feel"></div>
+            <div class="sunset"></div>
+          </div>
+        </main>
+        <section id="todaysForecast">
+          <div class="title">Todays Forecast</div>
+          <div id="hourly"></div>
+        </section>
+        <section id="daily"></section>
+      </div>
+    </div>
+  </body>
+</html>
